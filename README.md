@@ -6,6 +6,18 @@ An experimental machine learning project by **Anna Nefedova**, HSE University, i
 
 [Open the Jupyter notebook](cnn_mnist.ipynb) · [Recorded experiment results](recorded_results.csv)
 
+**[Visual report — experiment charts and digit predictions](RESULTS.md)** · [Training notebook](cnn_mnist.ipynb)
+
+## Selected visual results
+
+![Accuracy comparison across four groups of CNN experiments](figures/recorded-experiments.png)
+
+Each panel compares the original recorded settings for one experimental factor. Adam gave the best observed test score. The full table below includes macro-F1 and training loss for every comparison.
+
+![Original recorded MNIST digit predictions](figures/recorded-predictions.png)
+
+Examples of the original baseline model's recorded predictions. The preview is illustrative, not a new training result. [See all visual results and the recorded learning curve.](RESULTS.md)
+
 ## Objective
 
 Build a convolutional neural network (CNN) for the MNIST dataset, implement a reusable training and evaluation loop, and compare four factors under controlled baseline settings: number of epochs, optimizer, convolutional architecture, and batch size.
@@ -42,6 +54,10 @@ All values above are transcribed from the original coursework's saved outputs; t
 
 Python · PyTorch · torchvision · NumPy · scikit-learn · Matplotlib · Jupyter
 
+## View the project
+
+Start with the images in this README or open the [visual report](RESULTS.md) to browse all figures. The notebook is the reproducible code-and-analysis artifact; GitHub normally renders it as a notebook. If the notebook opens as raw JSON or its preview fails, use the standalone visual report or open the notebook in Jupyter.
+
 ## Run locally
 
 1. Clone this repository and open its folder in a terminal.
@@ -55,6 +71,9 @@ Python · PyTorch · torchvision · NumPy · scikit-learn · Matplotlib · Jupyt
 3. Run the notebook from the repository root. MNIST is downloaded automatically by torchvision on first run. CPU training is supported; CUDA is used automatically when available. The full experiment sweep can take time.
 
 ## Repository contents
+
+- [RESULTS.md](RESULTS.md) — full visual report and interpretation.
+- [figures/](figures/) — standalone PNG figures.
 
 - `cnn_mnist.ipynb` — documented experiment notebook, original recorded-result visualization and runnable training workflow.
 - `recorded_results.csv` — original saved metrics for all 11 comparisons.
