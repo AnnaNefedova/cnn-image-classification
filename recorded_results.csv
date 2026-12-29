@@ -1,0 +1,12 @@
+experiment,setting,accuracy,macro_f1,final_training_loss
+Epochs,2,0.9095,0.9084,0.3767
+Epochs,5,0.9446,0.9440,0.2246
+Epochs,10,0.9654,0.9652,0.1364
+Optimizer,SGD,0.9446,0.9440,0.2246
+Optimizer,Adam,0.9868,0.9867,0.0395
+Architecture,"Two conv, 3x3",0.9446,0.9440,0.2246
+Architecture,"One conv, 3x3",0.9195,0.9183,0.3077
+Architecture,"Two conv, 5x5",0.9499,0.9495,0.2040
+Batch size,16,0.9446,0.9440,0.2246
+Batch size,32,0.9205,0.9195,0.3080
+Batch size,64,0.8931,0.8915,0.4243
